@@ -1,0 +1,1633 @@
+year,state,metric_name,metric_value
+2016,Montana,3yr Rolling Avg EV Share (%),0.02
+2016,West Virginia,3yr Rolling Avg EV Share (%),0.01
+2016,Minnesota,3yr Rolling Avg EV Share (%),0.03
+2016,South Carolina,3yr Rolling Avg EV Share (%),0.02
+2016,North Carolina,3yr Rolling Avg EV Share (%),0.04
+2016,Michigan,3yr Rolling Avg EV Share (%),0.02
+2016,Massachusetts,3yr Rolling Avg EV Share (%),0.07
+2016,Oregon,3yr Rolling Avg EV Share (%),0.21
+2016,South Dakota,3yr Rolling Avg EV Share (%),0.01
+2016,Pennsylvania,3yr Rolling Avg EV Share (%),0.03
+2016,Washington,3yr Rolling Avg EV Share (%),0.24
+2016,Florida,3yr Rolling Avg EV Share (%),0.07
+2016,Indiana,3yr Rolling Avg EV Share (%),0.02
+2016,Hawaii,3yr Rolling Avg EV Share (%),0.40
+2016,Georgia,3yr Rolling Avg EV Share (%),0.21
+2016,Tennessee,3yr Rolling Avg EV Share (%),0.05
+2016,Maryland,3yr Rolling Avg EV Share (%),0.07
+2016,New Mexico,3yr Rolling Avg EV Share (%),0.03
+2016,New York,3yr Rolling Avg EV Share (%),0.05
+2016,California,3yr Rolling Avg EV Share (%),0.46
+2016,Utah,3yr Rolling Avg EV Share (%),0.10
+2016,Colorado,3yr Rolling Avg EV Share (%),0.11
+2016,Delaware,3yr Rolling Avg EV Share (%),0.04
+2016,Nevada,3yr Rolling Avg EV Share (%),0.09
+2016,Illinois,3yr Rolling Avg EV Share (%),0.06
+2016,Wisconsin,3yr Rolling Avg EV Share (%),0.05
+2016,Mississippi,3yr Rolling Avg EV Share (%),0.00
+2016,Wyoming,3yr Rolling Avg EV Share (%),0.02
+2016,New Jersey,3yr Rolling Avg EV Share (%),0.06
+2016,Maine,3yr Rolling Avg EV Share (%),0.03
+2016,North Dakota,3yr Rolling Avg EV Share (%),0.00
+2016,Louisiana,3yr Rolling Avg EV Share (%),0.01
+2016,Rhode Island,3yr Rolling Avg EV Share (%),0.03
+2016,Connecticut,3yr Rolling Avg EV Share (%),0.07
+2016,Kentucky,3yr Rolling Avg EV Share (%),0.01
+2016,Nebraska,3yr Rolling Avg EV Share (%),0.02
+2016,Ohio,3yr Rolling Avg EV Share (%),0.03
+2016,District Of Columbia,3yr Rolling Avg EV Share (%),0.19
+2016,Vermont,3yr Rolling Avg EV Share (%),0.05
+2016,Virginia,3yr Rolling Avg EV Share (%),0.04
+2016,Alabama,3yr Rolling Avg EV Share (%),0.01
+2016,Oklahoma,3yr Rolling Avg EV Share (%),0.01
+2016,New Hampshire,3yr Rolling Avg EV Share (%),0.03
+2016,Alaska,3yr Rolling Avg EV Share (%),0.03
+2016,Texas,3yr Rolling Avg EV Share (%),0.05
+2016,Kansas,3yr Rolling Avg EV Share (%),0.02
+2016,Missouri,3yr Rolling Avg EV Share (%),0.03
+2016,Arizona,3yr Rolling Avg EV Share (%),0.08
+2016,Idaho,3yr Rolling Avg EV Share (%),0.02
+2016,Arkansas,3yr Rolling Avg EV Share (%),0.01
+2016,Iowa,3yr Rolling Avg EV Share (%),0.01
+2016,South Carolina,EV Share (%),0.02
+2016,Idaho,EV Share (%),0.02
+2016,New Jersey,EV Share (%),0.06
+2016,New Hampshire,EV Share (%),0.03
+2016,North Carolina,EV Share (%),0.04
+2016,Oregon,EV Share (%),0.21
+2016,Tennessee,EV Share (%),0.05
+2016,Illinois,EV Share (%),0.06
+2016,South Dakota,EV Share (%),0.01
+2016,Texas,EV Share (%),0.05
+2016,Michigan,EV Share (%),0.02
+2016,Oklahoma,EV Share (%),0.01
+2016,Kansas,EV Share (%),0.02
+2016,Colorado,EV Share (%),0.11
+2016,Georgia,EV Share (%),0.21
+2016,Wisconsin,EV Share (%),0.05
+2016,Nevada,EV Share (%),0.09
+2016,Alaska,EV Share (%),0.03
+2016,Virginia,EV Share (%),0.04
+2016,Iowa,EV Share (%),0.01
+2016,California,EV Share (%),0.46
+2016,Connecticut,EV Share (%),0.07
+2016,North Dakota,EV Share (%),0.00
+2016,Florida,EV Share (%),0.07
+2016,Arkansas,EV Share (%),0.01
+2016,New Mexico,EV Share (%),0.03
+2016,Mississippi,EV Share (%),0.00
+2016,Wyoming,EV Share (%),0.02
+2016,Minnesota,EV Share (%),0.03
+2016,Utah,EV Share (%),0.10
+2016,Rhode Island,EV Share (%),0.03
+2016,Montana,EV Share (%),0.02
+2016,Alabama,EV Share (%),0.01
+2016,Nebraska,EV Share (%),0.02
+2016,Maryland,EV Share (%),0.07
+2016,Louisiana,EV Share (%),0.01
+2016,Massachusetts,EV Share (%),0.07
+2016,Missouri,EV Share (%),0.03
+2016,West Virginia,EV Share (%),0.01
+2016,Delaware,EV Share (%),0.04
+2016,District Of Columbia,EV Share (%),0.19
+2016,Vermont,EV Share (%),0.05
+2016,Arizona,EV Share (%),0.08
+2016,Ohio,EV Share (%),0.03
+2016,Indiana,EV Share (%),0.02
+2016,Kentucky,EV Share (%),0.01
+2016,Hawaii,EV Share (%),0.40
+2016,Maine,EV Share (%),0.03
+2016,Pennsylvania,EV Share (%),0.03
+2016,New York,EV Share (%),0.05
+2016,Washington,EV Share (%),0.24
+2016,Oregon,Total EV Registrations,7700
+2016,Alaska,Total EV Registrations,200
+2016,Iowa,Total EV Registrations,400
+2016,Mississippi,Total EV Registrations,100
+2016,Delaware,Total EV Registrations,300
+2016,Hawaii,Total EV Registrations,4200
+2016,New Jersey,Total EV Registrations,4200
+2016,Ohio,Total EV Registrations,2600
+2016,Massachusetts,Total EV Registrations,3600
+2016,South Carolina,Total EV Registrations,800
+2016,Oklahoma,Total EV Registrations,600
+2016,North Carolina,Total EV Registrations,2900
+2016,South Dakota,Total EV Registrations,100
+2016,West Virginia,Total EV Registrations,100
+2016,Nebraska,Total EV Registrations,300
+2016,Tennessee,Total EV Registrations,2600
+2016,Wyoming,Total EV Registrations,100
+2016,Pennsylvania,Total EV Registrations,3200
+2016,Illinois,Total EV Registrations,5800
+2016,Indiana,Total EV Registrations,1300
+2016,Utah,Total EV Registrations,2500
+2016,Rhode Island,Total EV Registrations,300
+2016,Colorado,Total EV Registrations,5300
+2016,California,Total EV Registrations,141500
+2016,New Mexico,Total EV Registrations,500
+2016,Alabama,Total EV Registrations,500
+2016,Wisconsin,Total EV Registrations,2600
+2016,Vermont,Total EV Registrations,300
+2016,District Of Columbia,Total EV Registrations,600
+2016,Louisiana,Total EV Registrations,400
+2016,Virginia,Total EV Registrations,3100
+2016,Arizona,Total EV Registrations,4700
+2016,Washington,Total EV Registrations,14900
+2016,Georgia,Total EV Registrations,18000
+2016,Maine,Total EV Registrations,300
+2016,North Dakota,Total EV Registrations,0
+2016,Montana,Total EV Registrations,200
+2016,Idaho,Total EV Registrations,400
+2016,Missouri,Total EV Registrations,1400
+2016,Kentucky,Total EV Registrations,500
+2016,Maryland,Total EV Registrations,3200
+2016,New Hampshire,Total EV Registrations,400
+2016,Texas,Total EV Registrations,11900
+2016,Kansas,Total EV Registrations,600
+2016,Connecticut,Total EV Registrations,2000
+2016,New York,Total EV Registrations,6100
+2016,Nevada,Total EV Registrations,2000
+2016,Arkansas,Total EV Registrations,200
+2016,Florida,Total EV Registrations,11600
+2016,Minnesota,Total EV Registrations,1600
+2016,Michigan,Total EV Registrations,1600
+2016,Wisconsin,YoY Change (%),
+2016,Massachusetts,YoY Change (%),
+2016,Mississippi,YoY Change (%),
+2016,Nevada,YoY Change (%),
+2016,Connecticut,YoY Change (%),
+2016,Virginia,YoY Change (%),
+2016,New Jersey,YoY Change (%),
+2016,Oregon,YoY Change (%),
+2016,Indiana,YoY Change (%),
+2016,Illinois,YoY Change (%),
+2016,Kansas,YoY Change (%),
+2016,New Mexico,YoY Change (%),
+2016,Maryland,YoY Change (%),
+2016,Georgia,YoY Change (%),
+2016,South Carolina,YoY Change (%),
+2016,Iowa,YoY Change (%),
+2016,Alabama,YoY Change (%),
+2016,Montana,YoY Change (%),
+2016,Rhode Island,YoY Change (%),
+2016,Arizona,YoY Change (%),
+2016,South Dakota,YoY Change (%),
+2016,Michigan,YoY Change (%),
+2016,Wyoming,YoY Change (%),
+2016,Minnesota,YoY Change (%),
+2016,Utah,YoY Change (%),
+2016,North Dakota,YoY Change (%),
+2016,Missouri,YoY Change (%),
+2016,Maine,YoY Change (%),
+2016,Hawaii,YoY Change (%),
+2016,Arkansas,YoY Change (%),
+2016,Delaware,YoY Change (%),
+2016,Nebraska,YoY Change (%),
+2016,New Hampshire,YoY Change (%),
+2016,Tennessee,YoY Change (%),
+2016,Idaho,YoY Change (%),
+2016,Louisiana,YoY Change (%),
+2016,District Of Columbia,YoY Change (%),
+2016,North Carolina,YoY Change (%),
+2016,Washington,YoY Change (%),
+2016,West Virginia,YoY Change (%),
+2016,New York,YoY Change (%),
+2016,Vermont,YoY Change (%),
+2016,Alaska,YoY Change (%),
+2016,Texas,YoY Change (%),
+2016,Oklahoma,YoY Change (%),
+2016,Pennsylvania,YoY Change (%),
+2016,Kentucky,YoY Change (%),
+2016,Ohio,YoY Change (%),
+2016,California,YoY Change (%),
+2016,Colorado,YoY Change (%),
+2016,Florida,YoY Change (%),
+2017,South Carolina,3yr Rolling Avg EV Share (%),0.02
+2017,Utah,3yr Rolling Avg EV Share (%),0.12
+2017,Illinois,3yr Rolling Avg EV Share (%),0.07
+2017,Connecticut,3yr Rolling Avg EV Share (%),0.08
+2017,Colorado,3yr Rolling Avg EV Share (%),0.13
+2017,Indiana,3yr Rolling Avg EV Share (%),0.02
+2017,California,3yr Rolling Avg EV Share (%),0.52
+2017,Arkansas,3yr Rolling Avg EV Share (%),0.01
+2017,Vermont,3yr Rolling Avg EV Share (%),0.08
+2017,Iowa,3yr Rolling Avg EV Share (%),0.01
+2017,Arizona,3yr Rolling Avg EV Share (%),0.10
+2017,Alaska,3yr Rolling Avg EV Share (%),0.04
+2017,Kansas,3yr Rolling Avg EV Share (%),0.03
+2017,Alabama,3yr Rolling Avg EV Share (%),0.01
+2017,Wyoming,3yr Rolling Avg EV Share (%),0.02
+2017,Rhode Island,3yr Rolling Avg EV Share (%),0.04
+2017,New York,3yr Rolling Avg EV Share (%),0.06
+2017,Wisconsin,3yr Rolling Avg EV Share (%),0.05
+2017,Kentucky,3yr Rolling Avg EV Share (%),0.01
+2017,North Dakota,3yr Rolling Avg EV Share (%),0.00
+2017,Louisiana,3yr Rolling Avg EV Share (%),0.01
+2017,Maine,3yr Rolling Avg EV Share (%),0.03
+2017,Pennsylvania,3yr Rolling Avg EV Share (%),0.03
+2017,Virginia,3yr Rolling Avg EV Share (%),0.05
+2017,Maryland,3yr Rolling Avg EV Share (%),0.08
+2017,Oregon,3yr Rolling Avg EV Share (%),0.24
+2017,Massachusetts,3yr Rolling Avg EV Share (%),0.09
+2017,Washington,3yr Rolling Avg EV Share (%),0.28
+2017,Michigan,3yr Rolling Avg EV Share (%),0.02
+2017,Minnesota,3yr Rolling Avg EV Share (%),0.04
+2017,Mississippi,3yr Rolling Avg EV Share (%),0.00
+2017,Oklahoma,3yr Rolling Avg EV Share (%),0.02
+2017,New Hampshire,3yr Rolling Avg EV Share (%),0.04
+2017,Missouri,3yr Rolling Avg EV Share (%),0.03
+2017,Montana,3yr Rolling Avg EV Share (%),0.02
+2017,Nebraska,3yr Rolling Avg EV Share (%),0.02
+2017,Ohio,3yr Rolling Avg EV Share (%),0.03
+2017,New Mexico,3yr Rolling Avg EV Share (%),0.03
+2017,Tennessee,3yr Rolling Avg EV Share (%),0.05
+2017,Georgia,3yr Rolling Avg EV Share (%),0.19
+2017,Florida,3yr Rolling Avg EV Share (%),0.08
+2017,Hawaii,3yr Rolling Avg EV Share (%),0.45
+2017,Nevada,3yr Rolling Avg EV Share (%),0.11
+2017,South Dakota,3yr Rolling Avg EV Share (%),0.01
+2017,West Virginia,3yr Rolling Avg EV Share (%),0.01
+2017,North Carolina,3yr Rolling Avg EV Share (%),0.04
+2017,District Of Columbia,3yr Rolling Avg EV Share (%),0.21
+2017,Idaho,3yr Rolling Avg EV Share (%),0.03
+2017,New Jersey,3yr Rolling Avg EV Share (%),0.08
+2017,Texas,3yr Rolling Avg EV Share (%),0.06
+2017,Delaware,3yr Rolling Avg EV Share (%),0.04
+2017,Alaska,EV Share (%),0.06
+2017,Delaware,EV Share (%),0.05
+2017,Virginia,EV Share (%),0.07
+2017,Arkansas,EV Share (%),0.01
+2017,Oregon,EV Share (%),0.27
+2017,Alabama,EV Share (%),0.02
+2017,New Mexico,EV Share (%),0.04
+2017,Mississippi,EV Share (%),0.01
+2017,Nebraska,EV Share (%),0.03
+2017,Oklahoma,EV Share (%),0.03
+2017,Iowa,EV Share (%),0.02
+2017,Washington,EV Share (%),0.32
+2017,Indiana,EV Share (%),0.03
+2017,Vermont,EV Share (%),0.11
+2017,Illinois,EV Share (%),0.08
+2017,Ohio,EV Share (%),0.04
+2017,Maine,EV Share (%),0.04
+2017,Wisconsin,EV Share (%),0.05
+2017,Missouri,EV Share (%),0.04
+2017,New Jersey,EV Share (%),0.10
+2017,Louisiana,EV Share (%),0.02
+2017,Wyoming,EV Share (%),0.02
+2017,Tennessee,EV Share (%),0.05
+2017,Florida,EV Share (%),0.10
+2017,New York,EV Share (%),0.08
+2017,Georgia,EV Share (%),0.17
+2017,Rhode Island,EV Share (%),0.05
+2017,Utah,EV Share (%),0.14
+2017,Hawaii,EV Share (%),0.51
+2017,Texas,EV Share (%),0.07
+2017,Pennsylvania,EV Share (%),0.04
+2017,Nevada,EV Share (%),0.14
+2017,California,EV Share (%),0.59
+2017,South Carolina,EV Share (%),0.03
+2017,Kansas,EV Share (%),0.04
+2017,Maryland,EV Share (%),0.09
+2017,West Virginia,EV Share (%),0.01
+2017,Montana,EV Share (%),0.03
+2017,Minnesota,EV Share (%),0.05
+2017,Arizona,EV Share (%),0.12
+2017,Kentucky,EV Share (%),0.02
+2017,District Of Columbia,EV Share (%),0.24
+2017,Michigan,EV Share (%),0.03
+2017,Connecticut,EV Share (%),0.10
+2017,North Carolina,EV Share (%),0.05
+2017,South Dakota,EV Share (%),0.01
+2017,New Hampshire,EV Share (%),0.05
+2017,North Dakota,EV Share (%),0.01
+2017,Colorado,EV Share (%),0.16
+2017,Idaho,EV Share (%),0.04
+2017,Massachusetts,EV Share (%),0.11
+2017,District Of Columbia,Total EV Registrations,800
+2017,Nevada,Total EV Registrations,3100
+2017,Maryland,Total EV Registrations,4400
+2017,Ohio,Total EV Registrations,3700
+2017,North Carolina,Total EV Registrations,4400
+2017,Oregon,Total EV Registrations,10000
+2017,New York,Total EV Registrations,9400
+2017,Tennessee,Total EV Registrations,2900
+2017,Minnesota,Total EV Registrations,2300
+2017,Mississippi,Total EV Registrations,200
+2017,Kentucky,Total EV Registrations,700
+2017,Arizona,Total EV Registrations,7200
+2017,Alaska,Total EV Registrations,400
+2017,Michigan,Total EV Registrations,2500
+2017,Pennsylvania,Total EV Registrations,4400
+2017,Montana,Total EV Registrations,300
+2017,Connecticut,Total EV Registrations,3000
+2017,Colorado,Total EV Registrations,8000
+2017,Georgia,Total EV Registrations,14400
+2017,Delaware,Total EV Registrations,400
+2017,Wisconsin,Total EV Registrations,2800
+2017,Oklahoma,Total EV Registrations,1200
+2017,New Mexico,Total EV Registrations,700
+2017,Nebraska,Total EV Registrations,500
+2017,South Dakota,Total EV Registrations,100
+2017,Idaho,Total EV Registrations,700
+2017,Louisiana,Total EV Registrations,600
+2017,California,Total EV Registrations,189700
+2017,Hawaii,Total EV Registrations,5400
+2017,Alabama,Total EV Registrations,800
+2017,Arkansas,Total EV Registrations,300
+2017,Indiana,Total EV Registrations,1900
+2017,Vermont,Total EV Registrations,700
+2017,Virginia,Total EV Registrations,5100
+2017,Maine,Total EV Registrations,500
+2017,Florida,Total EV Registrations,15900
+2017,Texas,Total EV Registrations,16100
+2017,Massachusetts,Total EV Registrations,5600
+2017,Missouri,Total EV Registrations,2100
+2017,Utah,Total EV Registrations,3600
+2017,South Carolina,Total EV Registrations,1200
+2017,West Virginia,Total EV Registrations,100
+2017,Washington,Total EV Registrations,21000
+2017,Wyoming,Total EV Registrations,100
+2017,Illinois,Total EV Registrations,8300
+2017,North Dakota,Total EV Registrations,100
+2017,New Hampshire,Total EV Registrations,600
+2017,Rhode Island,Total EV Registrations,400
+2017,Iowa,Total EV Registrations,600
+2017,Kansas,Total EV Registrations,1000
+2017,New Jersey,Total EV Registrations,6900
+2017,Ohio,YoY Change (%),0.01
+2017,Vermont,YoY Change (%),0.06
+2017,Connecticut,YoY Change (%),0.03
+2017,Kansas,YoY Change (%),0.02
+2017,Hawaii,YoY Change (%),0.11
+2017,Alabama,YoY Change (%),0.01
+2017,Nevada,YoY Change (%),0.05
+2017,Tennessee,YoY Change (%),0.00
+2017,Mississippi,YoY Change (%),0.01
+2017,Pennsylvania,YoY Change (%),0.01
+2017,Alaska,YoY Change (%),0.03
+2017,Massachusetts,YoY Change (%),0.04
+2017,Florida,YoY Change (%),0.03
+2017,New Jersey,YoY Change (%),0.04
+2017,Iowa,YoY Change (%),0.01
+2017,Washington,YoY Change (%),0.08
+2017,Michigan,YoY Change (%),0.01
+2017,New Hampshire,YoY Change (%),0.02
+2017,Wisconsin,YoY Change (%),0.00
+2017,Delaware,YoY Change (%),0.01
+2017,West Virginia,YoY Change (%),0.00
+2017,Minnesota,YoY Change (%),0.02
+2017,Virginia,YoY Change (%),0.03
+2017,Utah,YoY Change (%),0.04
+2017,New Mexico,YoY Change (%),0.01
+2017,Idaho,YoY Change (%),0.02
+2017,Georgia,YoY Change (%),-0.04
+2017,Rhode Island,YoY Change (%),0.02
+2017,North Dakota,YoY Change (%),0.01
+2017,Montana,YoY Change (%),0.01
+2017,California,YoY Change (%),0.13
+2017,Texas,YoY Change (%),0.02
+2017,Maryland,YoY Change (%),0.02
+2017,Maine,YoY Change (%),0.01
+2017,New York,YoY Change (%),0.03
+2017,Colorado,YoY Change (%),0.05
+2017,North Carolina,YoY Change (%),0.01
+2017,Illinois,YoY Change (%),0.02
+2017,South Carolina,YoY Change (%),0.01
+2017,South Dakota,YoY Change (%),0.00
+2017,Oklahoma,YoY Change (%),0.02
+2017,Oregon,YoY Change (%),0.06
+2017,Wyoming,YoY Change (%),0.00
+2017,Nebraska,YoY Change (%),0.01
+2017,Missouri,YoY Change (%),0.01
+2017,District Of Columbia,YoY Change (%),0.05
+2017,Kentucky,YoY Change (%),0.01
+2017,Arizona,YoY Change (%),0.04
+2017,Indiana,YoY Change (%),0.01
+2017,Arkansas,YoY Change (%),0.00
+2017,Louisiana,YoY Change (%),0.01
+2018,Arkansas,3yr Rolling Avg EV Share (%),0.01
+2018,Wisconsin,3yr Rolling Avg EV Share (%),0.05
+2018,Nevada,3yr Rolling Avg EV Share (%),0.15
+2018,Nebraska,3yr Rolling Avg EV Share (%),0.03
+2018,Ohio,3yr Rolling Avg EV Share (%),0.04
+2018,Montana,3yr Rolling Avg EV Share (%),0.03
+2018,Missouri,3yr Rolling Avg EV Share (%),0.04
+2018,Mississippi,3yr Rolling Avg EV Share (%),0.00
+2018,Oklahoma,3yr Rolling Avg EV Share (%),0.04
+2018,Minnesota,3yr Rolling Avg EV Share (%),0.06
+2018,Michigan,3yr Rolling Avg EV Share (%),0.03
+2018,Massachusetts,3yr Rolling Avg EV Share (%),0.12
+2018,Oregon,3yr Rolling Avg EV Share (%),0.28
+2018,Maryland,3yr Rolling Avg EV Share (%),0.11
+2018,Maine,3yr Rolling Avg EV Share (%),0.04
+2018,Pennsylvania,3yr Rolling Avg EV Share (%),0.05
+2018,Louisiana,3yr Rolling Avg EV Share (%),0.01
+2018,Kentucky,3yr Rolling Avg EV Share (%),0.02
+2018,Rhode Island,3yr Rolling Avg EV Share (%),0.05
+2018,Kansas,3yr Rolling Avg EV Share (%),0.04
+2018,Iowa,3yr Rolling Avg EV Share (%),0.02
+2018,Indiana,3yr Rolling Avg EV Share (%),0.03
+2018,Illinois,3yr Rolling Avg EV Share (%),0.09
+2018,West Virginia,3yr Rolling Avg EV Share (%),0.01
+2018,South Carolina,3yr Rolling Avg EV Share (%),0.03
+2018,Idaho,3yr Rolling Avg EV Share (%),0.04
+2018,Hawaii,3yr Rolling Avg EV Share (%),0.50
+2018,South Dakota,3yr Rolling Avg EV Share (%),0.01
+2018,Georgia,3yr Rolling Avg EV Share (%),0.18
+2018,Florida,3yr Rolling Avg EV Share (%),0.11
+2018,Tennessee,3yr Rolling Avg EV Share (%),0.05
+2018,District Of Columbia,3yr Rolling Avg EV Share (%),0.25
+2018,Delaware,3yr Rolling Avg EV Share (%),0.06
+2018,Texas,3yr Rolling Avg EV Share (%),0.07
+2018,Connecticut,3yr Rolling Avg EV Share (%),0.11
+2018,Utah,3yr Rolling Avg EV Share (%),0.15
+2018,Colorado,3yr Rolling Avg EV Share (%),0.17
+2018,Wyoming,3yr Rolling Avg EV Share (%),0.02
+2018,California,3yr Rolling Avg EV Share (%),0.62
+2018,Arizona,3yr Rolling Avg EV Share (%),0.13
+2018,Vermont,3yr Rolling Avg EV Share (%),0.11
+2018,Alaska,3yr Rolling Avg EV Share (%),0.05
+2018,Alabama,3yr Rolling Avg EV Share (%),0.02
+2018,Virginia,3yr Rolling Avg EV Share (%),0.08
+2018,Washington,3yr Rolling Avg EV Share (%),0.33
+2018,New Mexico,3yr Rolling Avg EV Share (%),0.04
+2018,New Jersey,3yr Rolling Avg EV Share (%),0.11
+2018,New York,3yr Rolling Avg EV Share (%),0.08
+2018,North Carolina,3yr Rolling Avg EV Share (%),0.06
+2018,New Hampshire,3yr Rolling Avg EV Share (%),0.05
+2018,North Dakota,3yr Rolling Avg EV Share (%),0.00
+2018,South Dakota,EV Share (%),0.02
+2018,Idaho,EV Share (%),0.06
+2018,Delaware,EV Share (%),0.09
+2018,Iowa,EV Share (%),0.04
+2018,Connecticut,EV Share (%),0.17
+2018,Arkansas,EV Share (%),0.02
+2018,Washington,EV Share (%),0.45
+2018,New Mexico,EV Share (%),0.07
+2018,New York,EV Share (%),0.13
+2018,Massachusetts,EV Share (%),0.19
+2018,Wisconsin,EV Share (%),0.07
+2018,Maine,EV Share (%),0.07
+2018,District Of Columbia,EV Share (%),0.33
+2018,Arizona,EV Share (%),0.21
+2018,Virginia,EV Share (%),0.13
+2018,West Virginia,EV Share (%),0.01
+2018,Alaska,EV Share (%),0.08
+2018,New Jersey,EV Share (%),0.19
+2018,Oregon,EV Share (%),0.36
+2018,Texas,EV Share (%),0.11
+2018,Louisiana,EV Share (%),0.02
+2018,Pennsylvania,EV Share (%),0.08
+2018,New Hampshire,EV Share (%),0.09
+2018,Rhode Island,EV Share (%),0.08
+2018,Indiana,EV Share (%),0.06
+2018,Kentucky,EV Share (%),0.03
+2018,Montana,EV Share (%),0.05
+2018,North Dakota,EV Share (%),0.01
+2018,Kansas,EV Share (%),0.07
+2018,Missouri,EV Share (%),0.06
+2018,Oklahoma,EV Share (%),0.09
+2018,California,EV Share (%),0.83
+2018,Alabama,EV Share (%),0.03
+2018,Nevada,EV Share (%),0.22
+2018,Ohio,EV Share (%),0.06
+2018,South Carolina,EV Share (%),0.04
+2018,Nebraska,EV Share (%),0.05
+2018,Hawaii,EV Share (%),0.61
+2018,Minnesota,EV Share (%),0.10
+2018,Colorado,EV Share (%),0.24
+2018,Vermont,EV Share (%),0.18
+2018,Tennessee,EV Share (%),0.07
+2018,Utah,EV Share (%),0.21
+2018,Georgia,EV Share (%),0.18
+2018,North Carolina,EV Share (%),0.09
+2018,Maryland,EV Share (%),0.18
+2018,Wyoming,EV Share (%),0.03
+2018,Michigan,EV Share (%),0.05
+2018,Florida,EV Share (%),0.16
+2018,Illinois,EV Share (%),0.13
+2018,Mississippi,EV Share (%),0.01
+2018,Utah,Total EV Registrations,5600
+2018,Arizona,Total EV Registrations,12600
+2018,District Of Columbia,Total EV Registrations,1100
+2018,Illinois,Total EV Registrations,13600
+2018,Mississippi,Total EV Registrations,300
+2018,Wyoming,Total EV Registrations,200
+2018,North Dakota,Total EV Registrations,100
+2018,North Carolina,Total EV Registrations,7300
+2018,Indiana,Total EV Registrations,3400
+2018,Iowa,Total EV Registrations,1100
+2018,Colorado,Total EV Registrations,12500
+2018,Rhode Island,Total EV Registrations,700
+2018,Michigan,Total EV Registrations,4200
+2018,South Carolina,Total EV Registrations,2000
+2018,California,Total EV Registrations,273500
+2018,Nevada,Total EV Registrations,5100
+2018,Florida,Total EV Registrations,27400
+2018,Idaho,Total EV Registrations,1100
+2018,Oklahoma,Total EV Registrations,3700
+2018,South Dakota,Total EV Registrations,200
+2018,Louisiana,Total EV Registrations,900
+2018,New Mexico,Total EV Registrations,1300
+2018,Maryland,Total EV Registrations,8400
+2018,Montana,Total EV Registrations,500
+2018,Alaska,Total EV Registrations,500
+2018,Georgia,Total EV Registrations,15900
+2018,Kansas,Total EV Registrations,1700
+2018,Maine,Total EV Registrations,800
+2018,Nebraska,Total EV Registrations,900
+2018,West Virginia,Total EV Registrations,200
+2018,Texas,Total EV Registrations,24500
+2018,Virginia,Total EV Registrations,9900
+2018,Vermont,Total EV Registrations,1100
+2018,New Jersey,Total EV Registrations,13400
+2018,Kentucky,Total EV Registrations,1200
+2018,Arkansas,Total EV Registrations,600
+2018,Oregon,Total EV Registrations,13800
+2018,Hawaii,Total EV Registrations,6600
+2018,Washington,Total EV Registrations,30200
+2018,Delaware,Total EV Registrations,800
+2018,Massachusetts,Total EV Registrations,10300
+2018,Pennsylvania,Total EV Registrations,8000
+2018,Connecticut,Total EV Registrations,5000
+2018,Tennessee,Total EV Registrations,3900
+2018,Alabama,Total EV Registrations,1300
+2018,Minnesota,Total EV Registrations,4900
+2018,Ohio,Total EV Registrations,6400
+2018,Wisconsin,Total EV Registrations,3700
+2018,New Hampshire,Total EV Registrations,1200
+2018,Missouri,Total EV Registrations,3500
+2018,New York,Total EV Registrations,15500
+2018,Iowa,YoY Change (%),0.02
+2018,Michigan,YoY Change (%),0.02
+2018,New Mexico,YoY Change (%),0.03
+2018,Kansas,YoY Change (%),0.03
+2018,Virginia,YoY Change (%),0.06
+2018,Colorado,YoY Change (%),0.08
+2018,South Dakota,YoY Change (%),0.01
+2018,Pennsylvania,YoY Change (%),0.04
+2018,Washington,YoY Change (%),0.13
+2018,Connecticut,YoY Change (%),0.07
+2018,District Of Columbia,YoY Change (%),0.09
+2018,Delaware,YoY Change (%),0.04
+2018,New Jersey,YoY Change (%),0.09
+2018,Arizona,YoY Change (%),0.09
+2018,Mississippi,YoY Change (%),0.00
+2018,Idaho,YoY Change (%),0.02
+2018,Maine,YoY Change (%),0.03
+2018,North Carolina,YoY Change (%),0.04
+2018,West Virginia,YoY Change (%),0.00
+2018,Indiana,YoY Change (%),0.03
+2018,Alaska,YoY Change (%),0.02
+2018,Arkansas,YoY Change (%),0.01
+2018,Oklahoma,YoY Change (%),0.06
+2018,Ohio,YoY Change (%),0.02
+2018,North Dakota,YoY Change (%),0.00
+2018,Oregon,YoY Change (%),0.09
+2018,Tennessee,YoY Change (%),0.02
+2018,Massachusetts,YoY Change (%),0.08
+2018,Nevada,YoY Change (%),0.08
+2018,Rhode Island,YoY Change (%),0.03
+2018,New Hampshire,YoY Change (%),0.04
+2018,Vermont,YoY Change (%),0.07
+2018,Illinois,YoY Change (%),0.05
+2018,Alabama,YoY Change (%),0.01
+2018,Montana,YoY Change (%),0.02
+2018,Kentucky,YoY Change (%),0.01
+2018,Missouri,YoY Change (%),0.02
+2018,Maryland,YoY Change (%),0.09
+2018,Utah,YoY Change (%),0.07
+2018,South Carolina,YoY Change (%),0.01
+2018,Nebraska,YoY Change (%),0.02
+2018,Hawaii,YoY Change (%),0.10
+2018,Louisiana,YoY Change (%),0.00
+2018,Georgia,YoY Change (%),0.01
+2018,Texas,YoY Change (%),0.04
+2018,California,YoY Change (%),0.24
+2018,Florida,YoY Change (%),0.06
+2018,New York,YoY Change (%),0.05
+2018,Wisconsin,YoY Change (%),0.02
+2018,Minnesota,YoY Change (%),0.05
+2018,Wyoming,YoY Change (%),0.01
+2019,Colorado,3yr Rolling Avg EV Share (%),0.25
+2019,Minnesota,3yr Rolling Avg EV Share (%),0.10
+2019,New Mexico,3yr Rolling Avg EV Share (%),0.07
+2019,Oregon,3yr Rolling Avg EV Share (%),0.37
+2019,Louisiana,3yr Rolling Avg EV Share (%),0.02
+2019,South Dakota,3yr Rolling Avg EV Share (%),0.02
+2019,Virginia,3yr Rolling Avg EV Share (%),0.13
+2019,Georgia,3yr Rolling Avg EV Share (%),0.18
+2019,North Dakota,3yr Rolling Avg EV Share (%),0.01
+2019,Pennsylvania,3yr Rolling Avg EV Share (%),0.08
+2019,District Of Columbia,3yr Rolling Avg EV Share (%),0.37
+2019,Arkansas,3yr Rolling Avg EV Share (%),0.02
+2019,Tennessee,3yr Rolling Avg EV Share (%),0.07
+2019,Wisconsin,3yr Rolling Avg EV Share (%),0.06
+2019,Florida,3yr Rolling Avg EV Share (%),0.16
+2019,Arizona,3yr Rolling Avg EV Share (%),0.21
+2019,Nebraska,3yr Rolling Avg EV Share (%),0.05
+2019,Maine,3yr Rolling Avg EV Share (%),0.07
+2019,Montana,3yr Rolling Avg EV Share (%),0.05
+2019,Utah,3yr Rolling Avg EV Share (%),0.21
+2019,North Carolina,3yr Rolling Avg EV Share (%),0.09
+2019,Alaska,3yr Rolling Avg EV Share (%),0.08
+2019,Connecticut,3yr Rolling Avg EV Share (%),0.16
+2019,Kansas,3yr Rolling Avg EV Share (%),0.06
+2019,Vermont,3yr Rolling Avg EV Share (%),0.19
+2019,Massachusetts,3yr Rolling Avg EV Share (%),0.19
+2019,Indiana,3yr Rolling Avg EV Share (%),0.06
+2019,Washington,3yr Rolling Avg EV Share (%),0.45
+2019,Rhode Island,3yr Rolling Avg EV Share (%),0.08
+2019,Ohio,3yr Rolling Avg EV Share (%),0.06
+2019,Alabama,3yr Rolling Avg EV Share (%),0.03
+2019,Illinois,3yr Rolling Avg EV Share (%),0.13
+2019,New Hampshire,3yr Rolling Avg EV Share (%),0.09
+2019,Michigan,3yr Rolling Avg EV Share (%),0.05
+2019,California,3yr Rolling Avg EV Share (%),0.82
+2019,Iowa,3yr Rolling Avg EV Share (%),0.03
+2019,Idaho,3yr Rolling Avg EV Share (%),0.06
+2019,Missouri,3yr Rolling Avg EV Share (%),0.06
+2019,Wyoming,3yr Rolling Avg EV Share (%),0.02
+2019,New Jersey,3yr Rolling Avg EV Share (%),0.19
+2019,Texas,3yr Rolling Avg EV Share (%),0.11
+2019,Nevada,3yr Rolling Avg EV Share (%),0.23
+2019,West Virginia,3yr Rolling Avg EV Share (%),0.01
+2019,Delaware,3yr Rolling Avg EV Share (%),0.09
+2019,Kentucky,3yr Rolling Avg EV Share (%),0.03
+2019,Mississippi,3yr Rolling Avg EV Share (%),0.01
+2019,South Carolina,3yr Rolling Avg EV Share (%),0.04
+2019,Hawaii,3yr Rolling Avg EV Share (%),0.64
+2019,Oklahoma,3yr Rolling Avg EV Share (%),0.06
+2019,Maryland,3yr Rolling Avg EV Share (%),0.18
+2019,New York,3yr Rolling Avg EV Share (%),0.13
+2019,District Of Columbia,EV Share (%),0.55
+2019,Tennessee,EV Share (%),0.09
+2019,Hawaii,EV Share (%),0.81
+2019,Kansas,EV Share (%),0.09
+2019,Ohio,EV Share (%),0.10
+2019,Arizona,EV Share (%),0.31
+2019,Mississippi,EV Share (%),0.02
+2019,Colorado,EV Share (%),0.37
+2019,Missouri,EV Share (%),0.09
+2019,Nevada,EV Share (%),0.33
+2019,Minnesota,EV Share (%),0.15
+2019,Texas,EV Share (%),0.16
+2019,Oklahoma,EV Share (%),0.08
+2019,Michigan,EV Share (%),0.08
+2019,North Dakota,EV Share (%),0.03
+2019,Georgia,EV Share (%),0.21
+2019,Alabama,EV Share (%),0.04
+2019,New Jersey,EV Share (%),0.28
+2019,Illinois,EV Share (%),0.19
+2019,Vermont,EV Share (%),0.28
+2019,Wyoming,EV Share (%),0.03
+2019,Utah,EV Share (%),0.28
+2019,Idaho,EV Share (%),0.09
+2019,California,EV Share (%),1.04
+2019,Iowa,EV Share (%),0.05
+2019,Kentucky,EV Share (%),0.05
+2019,South Carolina,EV Share (%),0.06
+2019,Massachusetts,EV Share (%),0.27
+2019,Oregon,EV Share (%),0.49
+2019,South Dakota,EV Share (%),0.03
+2019,Washington,EV Share (%),0.60
+2019,Alaska,EV Share (%),0.12
+2019,Nebraska,EV Share (%),0.07
+2019,Rhode Island,EV Share (%),0.12
+2019,North Carolina,EV Share (%),0.13
+2019,New Hampshire,EV Share (%),0.14
+2019,Wisconsin,EV Share (%),0.08
+2019,Virginia,EV Share (%),0.19
+2019,Pennsylvania,EV Share (%),0.12
+2019,Connecticut,EV Share (%),0.23
+2019,West Virginia,EV Share (%),0.03
+2019,New York,EV Share (%),0.20
+2019,Montana,EV Share (%),0.07
+2019,New Mexico,EV Share (%),0.10
+2019,Florida,EV Share (%),0.24
+2019,Louisiana,EV Share (%),0.04
+2019,Arkansas,EV Share (%),0.03
+2019,Delaware,EV Share (%),0.15
+2019,Maine,EV Share (%),0.11
+2019,Maryland,EV Share (%),0.28
+2019,Indiana,EV Share (%),0.09
+2019,Mississippi,Total EV Registrations,500
+2019,Louisiana,Total EV Registrations,1400
+2019,Vermont,Total EV Registrations,1700
+2019,Wyoming,Total EV Registrations,200
+2019,California,Total EV Registrations,349700
+2019,West Virginia,Total EV Registrations,400
+2019,Massachusetts,Total EV Registrations,14100
+2019,South Dakota,Total EV Registrations,300
+2019,Tennessee,Total EV Registrations,5700
+2019,North Dakota,Total EV Registrations,200
+2019,Pennsylvania,Total EV Registrations,12000
+2019,Connecticut,Total EV Registrations,6900
+2019,Arizona,Total EV Registrations,19500
+2019,Michigan,Total EV Registrations,6600
+2019,Minnesota,Total EV Registrations,7700
+2019,Nevada,Total EV Registrations,7900
+2019,Missouri,Total EV Registrations,4900
+2019,New Mexico,Total EV Registrations,1900
+2019,District Of Columbia,Total EV Registrations,1800
+2019,Wisconsin,Total EV Registrations,4700
+2019,Hawaii,Total EV Registrations,8800
+2019,Virginia,Total EV Registrations,15000
+2019,Colorado,Total EV Registrations,19200
+2019,Washington,Total EV Registrations,40400
+2019,Maryland,Total EV Registrations,13200
+2019,Texas,Total EV Registrations,38400
+2019,Maine,Total EV Registrations,1300
+2019,Illinois,Total EV Registrations,19300
+2019,New York,Total EV Registrations,23000
+2019,Rhode Island,Total EV Registrations,1100
+2019,Florida,Total EV Registrations,40300
+2019,Kansas,Total EV Registrations,2300
+2019,Georgia,Total EV Registrations,19000
+2019,Delaware,Total EV Registrations,1300
+2019,Oregon,Total EV Registrations,18800
+2019,Nebraska,Total EV Registrations,1300
+2019,Alabama,Total EV Registrations,2000
+2019,Oklahoma,Total EV Registrations,3400
+2019,Montana,Total EV Registrations,700
+2019,Idaho,Total EV Registrations,1600
+2019,Utah,Total EV Registrations,8000
+2019,South Carolina,Total EV Registrations,3000
+2019,New Jersey,Total EV Registrations,20200
+2019,Ohio,Total EV Registrations,10200
+2019,Kentucky,Total EV Registrations,1900
+2019,Indiana,Total EV Registrations,5100
+2019,Iowa,Total EV Registrations,1600
+2019,Alaska,Total EV Registrations,700
+2019,New Hampshire,Total EV Registrations,1900
+2019,Arkansas,Total EV Registrations,900
+2019,North Carolina,Total EV Registrations,11600
+2019,Hawaii,YoY Change (%),0.20
+2019,Arizona,YoY Change (%),0.10
+2019,Maryland,YoY Change (%),0.10
+2019,Montana,YoY Change (%),0.02
+2019,Rhode Island,YoY Change (%),0.04
+2019,West Virginia,YoY Change (%),0.02
+2019,Georgia,YoY Change (%),0.03
+2019,Nevada,YoY Change (%),0.11
+2019,Virginia,YoY Change (%),0.06
+2019,Louisiana,YoY Change (%),0.02
+2019,Delaware,YoY Change (%),0.06
+2019,Iowa,YoY Change (%),0.01
+2019,South Carolina,YoY Change (%),0.02
+2019,Minnesota,YoY Change (%),0.05
+2019,Missouri,YoY Change (%),0.03
+2019,Arkansas,YoY Change (%),0.01
+2019,Oregon,YoY Change (%),0.13
+2019,District Of Columbia,YoY Change (%),0.22
+2019,Wyoming,YoY Change (%),0.00
+2019,Michigan,YoY Change (%),0.03
+2019,Colorado,YoY Change (%),0.13
+2019,Indiana,YoY Change (%),0.03
+2019,New Jersey,YoY Change (%),0.09
+2019,Idaho,YoY Change (%),0.03
+2019,Florida,YoY Change (%),0.08
+2019,California,YoY Change (%),0.21
+2019,Massachusetts,YoY Change (%),0.08
+2019,South Dakota,YoY Change (%),0.01
+2019,New York,YoY Change (%),0.07
+2019,Vermont,YoY Change (%),0.10
+2019,Kentucky,YoY Change (%),0.02
+2019,Maine,YoY Change (%),0.04
+2019,Mississippi,YoY Change (%),0.01
+2019,Kansas,YoY Change (%),0.02
+2019,North Dakota,YoY Change (%),0.02
+2019,New Hampshire,YoY Change (%),0.05
+2019,Illinois,YoY Change (%),0.06
+2019,Alaska,YoY Change (%),0.04
+2019,New Mexico,YoY Change (%),0.03
+2019,North Carolina,YoY Change (%),0.04
+2019,Washington,YoY Change (%),0.15
+2019,Alabama,YoY Change (%),0.01
+2019,Oklahoma,YoY Change (%),-0.01
+2019,Pennsylvania,YoY Change (%),0.04
+2019,Wisconsin,YoY Change (%),0.01
+2019,Tennessee,YoY Change (%),0.02
+2019,Connecticut,YoY Change (%),0.06
+2019,Ohio,YoY Change (%),0.04
+2019,Texas,YoY Change (%),0.05
+2019,Utah,YoY Change (%),0.07
+2019,Nebraska,YoY Change (%),0.02
+2020,Arizona,3yr Rolling Avg EV Share (%),0.32
+2020,New Hampshire,3yr Rolling Avg EV Share (%),0.14
+2020,Pennsylvania,3yr Rolling Avg EV Share (%),0.12
+2020,Wyoming,3yr Rolling Avg EV Share (%),0.03
+2020,Kentucky,3yr Rolling Avg EV Share (%),0.05
+2020,South Carolina,3yr Rolling Avg EV Share (%),0.06
+2020,Hawaii,3yr Rolling Avg EV Share (%),0.80
+2020,Texas,3yr Rolling Avg EV Share (%),0.16
+2020,Mississippi,3yr Rolling Avg EV Share (%),0.02
+2020,Michigan,3yr Rolling Avg EV Share (%),0.08
+2020,Ohio,3yr Rolling Avg EV Share (%),0.10
+2020,New Jersey,3yr Rolling Avg EV Share (%),0.30
+2020,Connecticut,3yr Rolling Avg EV Share (%),0.23
+2020,Idaho,3yr Rolling Avg EV Share (%),0.09
+2020,Iowa,3yr Rolling Avg EV Share (%),0.05
+2020,Missouri,3yr Rolling Avg EV Share (%),0.09
+2020,Nevada,3yr Rolling Avg EV Share (%),0.33
+2020,Washington,3yr Rolling Avg EV Share (%),0.59
+2020,West Virginia,3yr Rolling Avg EV Share (%),0.02
+2020,Rhode Island,3yr Rolling Avg EV Share (%),0.12
+2020,Illinois,3yr Rolling Avg EV Share (%),0.19
+2020,Alabama,3yr Rolling Avg EV Share (%),0.04
+2020,Wisconsin,3yr Rolling Avg EV Share (%),0.08
+2020,Colorado,3yr Rolling Avg EV Share (%),0.36
+2020,Vermont,3yr Rolling Avg EV Share (%),0.27
+2020,Oklahoma,3yr Rolling Avg EV Share (%),0.08
+2020,North Carolina,3yr Rolling Avg EV Share (%),0.13
+2020,Indiana,3yr Rolling Avg EV Share (%),0.09
+2020,Oregon,3yr Rolling Avg EV Share (%),0.49
+2020,Kansas,3yr Rolling Avg EV Share (%),0.09
+2020,Alaska,3yr Rolling Avg EV Share (%),0.11
+2020,Florida,3yr Rolling Avg EV Share (%),0.24
+2020,Montana,3yr Rolling Avg EV Share (%),0.07
+2020,California,3yr Rolling Avg EV Share (%),1.03
+2020,Nebraska,3yr Rolling Avg EV Share (%),0.07
+2020,New Mexico,3yr Rolling Avg EV Share (%),0.10
+2020,Massachusetts,3yr Rolling Avg EV Share (%),0.28
+2020,North Dakota,3yr Rolling Avg EV Share (%),0.02
+2020,District Of Columbia,3yr Rolling Avg EV Share (%),0.54
+2020,Arkansas,3yr Rolling Avg EV Share (%),0.03
+2020,Utah,3yr Rolling Avg EV Share (%),0.29
+2020,Tennessee,3yr Rolling Avg EV Share (%),0.09
+2020,New York,3yr Rolling Avg EV Share (%),0.20
+2020,Maryland,3yr Rolling Avg EV Share (%),0.27
+2020,Louisiana,3yr Rolling Avg EV Share (%),0.03
+2020,Delaware,3yr Rolling Avg EV Share (%),0.15
+2020,Georgia,3yr Rolling Avg EV Share (%),0.21
+2020,Virginia,3yr Rolling Avg EV Share (%),0.19
+2020,Minnesota,3yr Rolling Avg EV Share (%),0.15
+2020,Maine,3yr Rolling Avg EV Share (%),0.11
+2020,South Dakota,3yr Rolling Avg EV Share (%),0.03
+2020,New Mexico,EV Share (%),0.14
+2020,District Of Columbia,EV Share (%),0.75
+2020,Montana,EV Share (%),0.09
+2020,Ohio,EV Share (%),0.14
+2020,Illinois,EV Share (%),0.25
+2020,Wisconsin,EV Share (%),0.11
+2020,Iowa,EV Share (%),0.07
+2020,California,EV Share (%),1.24
+2020,West Virginia,EV Share (%),0.04
+2020,Louisiana,EV Share (%),0.05
+2020,New York,EV Share (%),0.28
+2020,Delaware,EV Share (%),0.21
+2020,New Jersey,EV Share (%),0.43
+2020,Massachusetts,EV Share (%),0.39
+2020,Mississippi,EV Share (%),0.03
+2020,Georgia,EV Share (%),0.26
+2020,Oregon,EV Share (%),0.62
+2020,Arizona,EV Share (%),0.46
+2020,Indiana,EV Share (%),0.12
+2020,Alaska,EV Share (%),0.15
+2020,South Carolina,EV Share (%),0.09
+2020,Nebraska,EV Share (%),0.09
+2020,Connecticut,EV Share (%),0.31
+2020,Kentucky,EV Share (%),0.07
+2020,Florida,EV Share (%),0.34
+2020,Utah,EV Share (%),0.39
+2020,Maine,EV Share (%),0.16
+2020,Vermont,EV Share (%),0.36
+2020,North Dakota,EV Share (%),0.03
+2020,Tennessee,EV Share (%),0.13
+2020,Arkansas,EV Share (%),0.05
+2020,Colorado,EV Share (%),0.48
+2020,Pennsylvania,EV Share (%),0.17
+2020,New Hampshire,EV Share (%),0.20
+2020,Wyoming,EV Share (%),0.05
+2020,North Carolina,EV Share (%),0.18
+2020,Virginia,EV Share (%),0.27
+2020,Alabama,EV Share (%),0.06
+2020,Michigan,EV Share (%),0.12
+2020,Minnesota,EV Share (%),0.20
+2020,South Dakota,EV Share (%),0.04
+2020,Kansas,EV Share (%),0.12
+2020,Washington,EV Share (%),0.74
+2020,Texas,EV Share (%),0.21
+2020,Rhode Island,EV Share (%),0.18
+2020,Oklahoma,EV Share (%),0.08
+2020,Idaho,EV Share (%),0.12
+2020,Nevada,EV Share (%),0.46
+2020,Hawaii,EV Share (%),1.00
+2020,Maryland,EV Share (%),0.37
+2020,Missouri,EV Share (%),0.12
+2020,South Dakota,Total EV Registrations,400
+2020,Mississippi,Total EV Registrations,800
+2020,Nevada,Total EV Registrations,11000
+2020,Nebraska,Total EV Registrations,1800
+2020,New Jersey,Total EV Registrations,30400
+2020,Virginia,Total EV Registrations,20500
+2020,Texas,Total EV Registrations,52200
+2020,Oklahoma,Total EV Registrations,3400
+2020,Florida,Total EV Registrations,58200
+2020,Connecticut,Total EV Registrations,9000
+2020,Kansas,Total EV Registrations,3100
+2020,Delaware,Total EV Registrations,1900
+2020,Illinois,Total EV Registrations,26000
+2020,Indiana,Total EV Registrations,7000
+2020,Kentucky,Total EV Registrations,2600
+2020,Missouri,Total EV Registrations,6700
+2020,Alabama,Total EV Registrations,2900
+2020,District Of Columbia,Total EV Registrations,2400
+2020,Tennessee,Total EV Registrations,7800
+2020,Idaho,Total EV Registrations,2300
+2020,South Carolina,Total EV Registrations,4400
+2020,New York,Total EV Registrations,32600
+2020,Michigan,Total EV Registrations,10600
+2020,New Hampshire,Total EV Registrations,2700
+2020,Arkansas,Total EV Registrations,1300
+2020,Maine,Total EV Registrations,1900
+2020,West Virginia,Total EV Registrations,600
+2020,New Mexico,Total EV Registrations,2600
+2020,Montana,Total EV Registrations,900
+2020,Arizona,Total EV Registrations,28800
+2020,Maryland,Total EV Registrations,18000
+2020,Louisiana,Total EV Registrations,2000
+2020,Iowa,Total EV Registrations,2300
+2020,California,Total EV Registrations,425300
+2020,Georgia,Total EV Registrations,23500
+2020,Vermont,Total EV Registrations,2200
+2020,Rhode Island,Total EV Registrations,1600
+2020,Colorado,Total EV Registrations,24700
+2020,Utah,Total EV Registrations,11200
+2020,Wyoming,Total EV Registrations,300
+2020,North Dakota,Total EV Registrations,200
+2020,North Carolina,Total EV Registrations,16200
+2020,Oregon,Total EV Registrations,22800
+2020,Minnesota,Total EV Registrations,10400
+2020,Massachusetts,Total EV Registrations,21000
+2020,Hawaii,Total EV Registrations,10700
+2020,Pennsylvania,Total EV Registrations,17500
+2020,Washington,Total EV Registrations,50500
+2020,Wisconsin,Total EV Registrations,6300
+2020,Ohio,Total EV Registrations,14500
+2020,Alaska,Total EV Registrations,900
+2020,Louisiana,YoY Change (%),0.01
+2020,Oregon,YoY Change (%),0.13
+2020,West Virginia,YoY Change (%),0.01
+2020,Colorado,YoY Change (%),0.11
+2020,Vermont,YoY Change (%),0.08
+2020,Nebraska,YoY Change (%),0.02
+2020,Delaware,YoY Change (%),0.06
+2020,Kentucky,YoY Change (%),0.02
+2020,New Jersey,YoY Change (%),0.15
+2020,Iowa,YoY Change (%),0.02
+2020,Arkansas,YoY Change (%),0.02
+2020,Massachusetts,YoY Change (%),0.12
+2020,California,YoY Change (%),0.20
+2020,Maryland,YoY Change (%),0.09
+2020,Wyoming,YoY Change (%),0.02
+2020,Missouri,YoY Change (%),0.03
+2020,Kansas,YoY Change (%),0.03
+2020,Connecticut,YoY Change (%),0.08
+2020,Nevada,YoY Change (%),0.13
+2020,New Mexico,YoY Change (%),0.04
+2020,Alabama,YoY Change (%),0.02
+2020,North Carolina,YoY Change (%),0.05
+2020,Hawaii,YoY Change (%),0.19
+2020,Washington,YoY Change (%),0.14
+2020,Idaho,YoY Change (%),0.03
+2020,District Of Columbia,YoY Change (%),0.20
+2020,Mississippi,YoY Change (%),0.01
+2020,Indiana,YoY Change (%),0.03
+2020,Wisconsin,YoY Change (%),0.03
+2020,Michigan,YoY Change (%),0.04
+2020,Pennsylvania,YoY Change (%),0.05
+2020,Virginia,YoY Change (%),0.08
+2020,Illinois,YoY Change (%),0.06
+2020,Alaska,YoY Change (%),0.03
+2020,South Dakota,YoY Change (%),0.01
+2020,Florida,YoY Change (%),0.10
+2020,Arizona,YoY Change (%),0.15
+2020,Montana,YoY Change (%),0.02
+2020,Rhode Island,YoY Change (%),0.06
+2020,Oklahoma,YoY Change (%),0.00
+2020,Maine,YoY Change (%),0.05
+2020,Minnesota,YoY Change (%),0.05
+2020,Ohio,YoY Change (%),0.04
+2020,Georgia,YoY Change (%),0.05
+2020,Tennessee,YoY Change (%),0.04
+2020,New Hampshire,YoY Change (%),0.06
+2020,Texas,YoY Change (%),0.05
+2020,North Dakota,YoY Change (%),0.00
+2020,South Carolina,YoY Change (%),0.03
+2020,Utah,YoY Change (%),0.11
+2020,New York,YoY Change (%),0.08
+2021,Texas,3yr Rolling Avg EV Share (%),0.23
+2021,Utah,3yr Rolling Avg EV Share (%),0.41
+2021,Vermont,3yr Rolling Avg EV Share (%),0.40
+2021,Wyoming,3yr Rolling Avg EV Share (%),0.05
+2021,Virginia,3yr Rolling Avg EV Share (%),0.28
+2021,Nebraska,3yr Rolling Avg EV Share (%),0.10
+2021,Nevada,3yr Rolling Avg EV Share (%),0.49
+2021,Iowa,3yr Rolling Avg EV Share (%),0.08
+2021,Indiana,3yr Rolling Avg EV Share (%),0.12
+2021,New Hampshire,3yr Rolling Avg EV Share (%),0.21
+2021,Illinois,3yr Rolling Avg EV Share (%),0.26
+2021,New Jersey,3yr Rolling Avg EV Share (%),0.46
+2021,Maryland,3yr Rolling Avg EV Share (%),0.38
+2021,Idaho,3yr Rolling Avg EV Share (%),0.13
+2021,Missouri,3yr Rolling Avg EV Share (%),0.13
+2021,Louisiana,3yr Rolling Avg EV Share (%),0.05
+2021,Hawaii,3yr Rolling Avg EV Share (%),1.04
+2021,New Mexico,3yr Rolling Avg EV Share (%),0.15
+2021,Georgia,3yr Rolling Avg EV Share (%),0.27
+2021,Florida,3yr Rolling Avg EV Share (%),0.37
+2021,Massachusetts,3yr Rolling Avg EV Share (%),0.40
+2021,New York,3yr Rolling Avg EV Share (%),0.31
+2021,District Of Columbia,3yr Rolling Avg EV Share (%),0.81
+2021,West Virginia,3yr Rolling Avg EV Share (%),0.04
+2021,Mississippi,3yr Rolling Avg EV Share (%),0.03
+2021,Delaware,3yr Rolling Avg EV Share (%),0.23
+2021,Kentucky,3yr Rolling Avg EV Share (%),0.07
+2021,North Carolina,3yr Rolling Avg EV Share (%),0.19
+2021,Michigan,3yr Rolling Avg EV Share (%),0.13
+2021,Connecticut,3yr Rolling Avg EV Share (%),0.33
+2021,Colorado,3yr Rolling Avg EV Share (%),0.51
+2021,Minnesota,3yr Rolling Avg EV Share (%),0.21
+2021,North Dakota,3yr Rolling Avg EV Share (%),0.03
+2021,California,3yr Rolling Avg EV Share (%),1.29
+2021,Ohio,3yr Rolling Avg EV Share (%),0.14
+2021,Arkansas,3yr Rolling Avg EV Share (%),0.05
+2021,Oklahoma,3yr Rolling Avg EV Share (%),0.11
+2021,Arizona,3yr Rolling Avg EV Share (%),0.47
+2021,Alaska,3yr Rolling Avg EV Share (%),0.16
+2021,Alabama,3yr Rolling Avg EV Share (%),0.06
+2021,Oregon,3yr Rolling Avg EV Share (%),0.63
+2021,Pennsylvania,3yr Rolling Avg EV Share (%),0.18
+2021,Kansas,3yr Rolling Avg EV Share (%),0.12
+2021,Washington,3yr Rolling Avg EV Share (%),0.77
+2021,Montana,3yr Rolling Avg EV Share (%),0.10
+2021,Rhode Island,3yr Rolling Avg EV Share (%),0.19
+2021,South Carolina,3yr Rolling Avg EV Share (%),0.10
+2021,South Dakota,3yr Rolling Avg EV Share (%),0.05
+2021,Wisconsin,3yr Rolling Avg EV Share (%),0.12
+2021,Tennessee,3yr Rolling Avg EV Share (%),0.14
+2021,Maine,3yr Rolling Avg EV Share (%),0.17
+2021,Florida,EV Share (%),0.54
+2021,Oklahoma,EV Share (%),0.17
+2021,Michigan,EV Share (%),0.21
+2021,District Of Columbia,EV Share (%),1.15
+2021,Colorado,EV Share (%),0.70
+2021,Vermont,EV Share (%),0.56
+2021,Arizona,EV Share (%),0.64
+2021,Rhode Island,EV Share (%),0.28
+2021,Washington,EV Share (%),0.97
+2021,Georgia,EV Share (%),0.36
+2021,New York,EV Share (%),0.46
+2021,Massachusetts,EV Share (%),0.56
+2021,Alaska,EV Share (%),0.23
+2021,Indiana,EV Share (%),0.17
+2021,Delaware,EV Share (%),0.33
+2021,California,EV Share (%),1.61
+2021,Wisconsin,EV Share (%),0.17
+2021,North Carolina,EV Share (%),0.28
+2021,Pennsylvania,EV Share (%),0.26
+2021,Virginia,EV Share (%),0.40
+2021,Ohio,EV Share (%),0.20
+2021,Oregon,EV Share (%),0.80
+2021,Louisiana,EV Share (%),0.08
+2021,South Dakota,EV Share (%),0.08
+2021,Kansas,EV Share (%),0.17
+2021,Nebraska,EV Share (%),0.14
+2021,New Jersey,EV Share (%),0.67
+2021,Iowa,EV Share (%),0.12
+2021,New Mexico,EV Share (%),0.22
+2021,West Virginia,EV Share (%),0.07
+2021,Wyoming,EV Share (%),0.08
+2021,Alabama,EV Share (%),0.10
+2021,Montana,EV Share (%),0.16
+2021,New Hampshire,EV Share (%),0.29
+2021,South Carolina,EV Share (%),0.15
+2021,Mississippi,EV Share (%),0.05
+2021,Nevada,EV Share (%),0.70
+2021,Connecticut,EV Share (%),0.46
+2021,Kentucky,EV Share (%),0.10
+2021,North Dakota,EV Share (%),0.05
+2021,Texas,EV Share (%),0.33
+2021,Hawaii,EV Share (%),1.31
+2021,Missouri,EV Share (%),0.18
+2021,Tennessee,EV Share (%),0.20
+2021,Maine,EV Share (%),0.24
+2021,Arkansas,EV Share (%),0.09
+2021,Minnesota,EV Share (%),0.29
+2021,Maryland,EV Share (%),0.51
+2021,Illinois,EV Share (%),0.36
+2021,Idaho,EV Share (%),0.18
+2021,Utah,EV Share (%),0.56
+2021,Rhode Island,Total EV Registrations,2500
+2021,Vermont,Total EV Registrations,3400
+2021,West Virginia,Total EV Registrations,1000
+2021,Utah,Total EV Registrations,16500
+2021,Nebraska,Total EV Registrations,2700
+2021,Indiana,Total EV Registrations,10400
+2021,New Hampshire,Total EV Registrations,4000
+2021,Texas,Total EV Registrations,80900
+2021,Arkansas,Total EV Registrations,2400
+2021,New Jersey,Total EV Registrations,47800
+2021,Idaho,Total EV Registrations,3500
+2021,North Carolina,Total EV Registrations,25200
+2021,Oklahoma,Total EV Registrations,7100
+2021,Connecticut,Total EV Registrations,13300
+2021,South Dakota,Total EV Registrations,700
+2021,Illinois,Total EV Registrations,36500
+2021,Maryland,Total EV Registrations,25600
+2021,Colorado,Total EV Registrations,37000
+2021,Kentucky,Total EV Registrations,4200
+2021,South Carolina,Total EV Registrations,7400
+2021,Wisconsin,Total EV Registrations,9300
+2021,Tennessee,Total EV Registrations,12200
+2021,Oregon,Total EV Registrations,30300
+2021,Mississippi,Total EV Registrations,1300
+2021,Florida,Total EV Registrations,95600
+2021,Georgia,Total EV Registrations,34000
+2021,Missouri,Total EV Registrations,10000
+2021,Arizona,Total EV Registrations,40700
+2021,Washington,Total EV Registrations,66800
+2021,Alaska,Total EV Registrations,1300
+2021,Minnesota,Total EV Registrations,15000
+2021,Massachusetts,Total EV Registrations,30500
+2021,California,Total EV Registrations,563100
+2021,Montana,Total EV Registrations,1600
+2021,Pennsylvania,Total EV Registrations,26800
+2021,Hawaii,Total EV Registrations,14200
+2021,New York,Total EV Registrations,51900
+2021,Maine,Total EV Registrations,3000
+2021,Nevada,Total EV Registrations,17400
+2021,Iowa,Total EV Registrations,3700
+2021,Delaware,Total EV Registrations,3000
+2021,Wyoming,Total EV Registrations,500
+2021,District Of Columbia,Total EV Registrations,3700
+2021,North Dakota,Total EV Registrations,400
+2021,Louisiana,Total EV Registrations,3200
+2021,Kansas,Total EV Registrations,4500
+2021,Ohio,Total EV Registrations,21200
+2021,New Mexico,Total EV Registrations,4200
+2021,Virginia,Total EV Registrations,30700
+2021,Michigan,Total EV Registrations,17500
+2021,Alabama,Total EV Registrations,4700
+2021,Rhode Island,YoY Change (%),0.10
+2021,Washington,YoY Change (%),0.23
+2021,Michigan,YoY Change (%),0.09
+2021,Maine,YoY Change (%),0.08
+2021,New Hampshire,YoY Change (%),0.09
+2021,Oklahoma,YoY Change (%),0.09
+2021,Colorado,YoY Change (%),0.22
+2021,Pennsylvania,YoY Change (%),0.09
+2021,Mississippi,YoY Change (%),0.02
+2021,Florida,YoY Change (%),0.20
+2021,Arizona,YoY Change (%),0.18
+2021,Texas,YoY Change (%),0.12
+2021,New Jersey,YoY Change (%),0.24
+2021,Iowa,YoY Change (%),0.05
+2021,Utah,YoY Change (%),0.17
+2021,Idaho,YoY Change (%),0.06
+2021,Delaware,YoY Change (%),0.12
+2021,New York,YoY Change (%),0.18
+2021,New Mexico,YoY Change (%),0.08
+2021,Louisiana,YoY Change (%),0.03
+2021,Nevada,YoY Change (%),0.24
+2021,Missouri,YoY Change (%),0.06
+2021,Hawaii,YoY Change (%),0.31
+2021,Kansas,YoY Change (%),0.05
+2021,Illinois,YoY Change (%),0.11
+2021,Georgia,YoY Change (%),0.10
+2021,Kentucky,YoY Change (%),0.03
+2021,Minnesota,YoY Change (%),0.09
+2021,North Dakota,YoY Change (%),0.02
+2021,Indiana,YoY Change (%),0.05
+2021,West Virginia,YoY Change (%),0.03
+2021,Wyoming,YoY Change (%),0.03
+2021,Wisconsin,YoY Change (%),0.06
+2021,Connecticut,YoY Change (%),0.15
+2021,Massachusetts,YoY Change (%),0.17
+2021,Tennessee,YoY Change (%),0.07
+2021,Alaska,YoY Change (%),0.08
+2021,Maryland,YoY Change (%),0.14
+2021,District Of Columbia,YoY Change (%),0.40
+2021,California,YoY Change (%),0.37
+2021,Ohio,YoY Change (%),0.06
+2021,Arkansas,YoY Change (%),0.04
+2021,Montana,YoY Change (%),0.07
+2021,Vermont,YoY Change (%),0.20
+2021,Nebraska,YoY Change (%),0.05
+2021,Oregon,YoY Change (%),0.18
+2021,South Dakota,YoY Change (%),0.04
+2021,South Carolina,YoY Change (%),0.06
+2021,Virginia,YoY Change (%),0.13
+2021,North Carolina,YoY Change (%),0.10
+2021,Alabama,YoY Change (%),0.04
+2022,Idaho,3yr Rolling Avg EV Share (%),0.20
+2022,New Hampshire,3yr Rolling Avg EV Share (%),0.33
+2022,Alaska,3yr Rolling Avg EV Share (%),0.24
+2022,Virginia,3yr Rolling Avg EV Share (%),0.47
+2022,Utah,3yr Rolling Avg EV Share (%),0.62
+2022,California,3yr Rolling Avg EV Share (%),1.78
+2022,Texas,3yr Rolling Avg EV Share (%),0.37
+2022,North Dakota,3yr Rolling Avg EV Share (%),0.05
+2022,Nebraska,3yr Rolling Avg EV Share (%),0.15
+2022,Maine,3yr Rolling Avg EV Share (%),0.27
+2022,Missouri,3yr Rolling Avg EV Share (%),0.21
+2022,Rhode Island,3yr Rolling Avg EV Share (%),0.31
+2022,West Virginia,3yr Rolling Avg EV Share (%),0.08
+2022,Oregon,3yr Rolling Avg EV Share (%),0.88
+2022,Tennessee,3yr Rolling Avg EV Share (%),0.22
+2022,Iowa,3yr Rolling Avg EV Share (%),0.13
+2022,Minnesota,3yr Rolling Avg EV Share (%),0.32
+2022,Colorado,3yr Rolling Avg EV Share (%),0.76
+2022,Wisconsin,3yr Rolling Avg EV Share (%),0.19
+2022,Pennsylvania,3yr Rolling Avg EV Share (%),0.30
+2022,South Carolina,3yr Rolling Avg EV Share (%),0.17
+2022,Nevada,3yr Rolling Avg EV Share (%),0.82
+2022,Kansas,3yr Rolling Avg EV Share (%),0.19
+2022,South Dakota,3yr Rolling Avg EV Share (%),0.08
+2022,Michigan,3yr Rolling Avg EV Share (%),0.24
+2022,Connecticut,3yr Rolling Avg EV Share (%),0.50
+2022,North Carolina,3yr Rolling Avg EV Share (%),0.32
+2022,Arizona,3yr Rolling Avg EV Share (%),0.70
+2022,Oklahoma,3yr Rolling Avg EV Share (%),0.21
+2022,Washington,3yr Rolling Avg EV Share (%),1.08
+2022,Delaware,3yr Rolling Avg EV Share (%),0.37
+2022,Mississippi,3yr Rolling Avg EV Share (%),0.05
+2022,New York,3yr Rolling Avg EV Share (%),0.49
+2022,Vermont,3yr Rolling Avg EV Share (%),0.60
+2022,District Of Columbia,3yr Rolling Avg EV Share (%),1.25
+2022,Massachusetts,3yr Rolling Avg EV Share (%),0.62
+2022,Kentucky,3yr Rolling Avg EV Share (%),0.12
+2022,Indiana,3yr Rolling Avg EV Share (%),0.19
+2022,Alabama,3yr Rolling Avg EV Share (%),0.11
+2022,Illinois,3yr Rolling Avg EV Share (%),0.42
+2022,Florida,3yr Rolling Avg EV Share (%),0.60
+2022,Arkansas,3yr Rolling Avg EV Share (%),0.11
+2022,Georgia,3yr Rolling Avg EV Share (%),0.41
+2022,Wyoming,3yr Rolling Avg EV Share (%),0.08
+2022,New Mexico,3yr Rolling Avg EV Share (%),0.24
+2022,Ohio,3yr Rolling Avg EV Share (%),0.22
+2022,Hawaii,3yr Rolling Avg EV Share (%),1.38
+2022,Louisiana,3yr Rolling Avg EV Share (%),0.09
+2022,Montana,3yr Rolling Avg EV Share (%),0.19
+2022,New Jersey,3yr Rolling Avg EV Share (%),0.77
+2022,Maryland,3yr Rolling Avg EV Share (%),0.59
+2022,Mississippi,EV Share (%),0.09
+2022,Indiana,EV Share (%),0.29
+2022,Iowa,EV Share (%),0.20
+2022,New Jersey,EV Share (%),1.22
+2022,North Carolina,EV Share (%),0.51
+2022,Utah,EV Share (%),0.93
+2022,Florida,EV Share (%),0.93
+2022,Oklahoma,EV Share (%),0.38
+2022,Nevada,EV Share (%),1.31
+2022,Montana,EV Share (%),0.33
+2022,Alabama,EV Share (%),0.18
+2022,Missouri,EV Share (%),0.33
+2022,Washington,EV Share (%),1.53
+2022,Idaho,EV Share (%),0.31
+2022,Nebraska,EV Share (%),0.24
+2022,Maryland,EV Share (%),0.91
+2022,Tennessee,EV Share (%),0.34
+2022,Virginia,EV Share (%),0.74
+2022,Wisconsin,EV Share (%),0.29
+2022,West Virginia,EV Share (%),0.13
+2022,New Mexico,EV Share (%),0.37
+2022,Oregon,EV Share (%),1.24
+2022,South Dakota,EV Share (%),0.13
+2022,Arkansas,EV Share (%),0.19
+2022,Ohio,EV Share (%),0.33
+2022,Delaware,EV Share (%),0.59
+2022,Arizona,EV Share (%),1.01
+2022,Wyoming,EV Share (%),0.12
+2022,Georgia,EV Share (%),0.63
+2022,Rhode Island,EV Share (%),0.49
+2022,North Dakota,EV Share (%),0.08
+2022,Connecticut,EV Share (%),0.75
+2022,Vermont,EV Share (%),0.89
+2022,Illinois,EV Share (%),0.67
+2022,Minnesota,EV Share (%),0.48
+2022,South Carolina,EV Share (%),0.27
+2022,Kansas,EV Share (%),0.29
+2022,Texas,EV Share (%),0.59
+2022,New York,EV Share (%),0.75
+2022,Colorado,EV Share (%),1.11
+2022,Pennsylvania,EV Share (%),0.47
+2022,District Of Columbia,EV Share (%),1.85
+2022,Alaska,EV Share (%),0.36
+2022,Massachusetts,EV Share (%),0.91
+2022,Louisiana,EV Share (%),0.16
+2022,Maine,EV Share (%),0.41
+2022,Michigan,EV Share (%),0.39
+2022,Hawaii,EV Share (%),1.83
+2022,California,EV Share (%),2.50
+2022,New Hampshire,EV Share (%),0.51
+2022,Kentucky,EV Share (%),0.19
+2022,Vermont,Total EV Registrations,5300
+2022,Virginia,Total EV Registrations,56600
+2022,District Of Columbia,Total EV Registrations,5900
+2022,Wyoming,Total EV Registrations,800
+2022,Oklahoma,Total EV Registrations,16300
+2022,Tennessee,Total EV Registrations,22000
+2022,Pennsylvania,Total EV Registrations,47400
+2022,Delaware,Total EV Registrations,5400
+2022,Hawaii,Total EV Registrations,19800
+2022,Minnesota,Total EV Registrations,24300
+2022,South Dakota,Total EV Registrations,1200
+2022,Texas,Total EV Registrations,149000
+2022,Florida,Total EV Registrations,168000
+2022,Kansas,Total EV Registrations,7600
+2022,South Carolina,Total EV Registrations,13500
+2022,Louisiana,Total EV Registrations,5900
+2022,Georgia,Total EV Registrations,60100
+2022,Michigan,Total EV Registrations,33100
+2022,Montana,Total EV Registrations,3300
+2022,North Dakota,Total EV Registrations,600
+2022,Utah,Total EV Registrations,28000
+2022,Connecticut,Total EV Registrations,22000
+2022,Nebraska,Total EV Registrations,4600
+2022,West Virginia,Total EV Registrations,1900
+2022,Oregon,Total EV Registrations,47000
+2022,Idaho,Total EV Registrations,5900
+2022,New Mexico,Total EV Registrations,7100
+2022,North Carolina,Total EV Registrations,45600
+2022,Maine,Total EV Registrations,5000
+2022,Kentucky,Total EV Registrations,7600
+2022,Missouri,Total EV Registrations,17900
+2022,Alabama,Total EV Registrations,8700
+2022,New York,Total EV Registrations,84700
+2022,Alaska,Total EV Registrations,2000
+2022,California,Total EV Registrations,903600
+2022,Washington,Total EV Registrations,104100
+2022,Arkansas,Total EV Registrations,5100
+2022,Wisconsin,Total EV Registrations,15700
+2022,Massachusetts,Total EV Registrations,49400
+2022,Illinois,Total EV Registrations,66900
+2022,Ohio,Total EV Registrations,34100
+2022,Mississippi,Total EV Registrations,2400
+2022,Nevada,Total EV Registrations,32900
+2022,Indiana,Total EV Registrations,17700
+2022,New Hampshire,Total EV Registrations,7000
+2022,Rhode Island,Total EV Registrations,4300
+2022,Arizona,Total EV Registrations,65800
+2022,New Jersey,Total EV Registrations,87000
+2022,Colorado,Total EV Registrations,59900
+2022,Iowa,Total EV Registrations,6200
+2022,Maryland,Total EV Registrations,46100
+2022,Kentucky,YoY Change (%),0.09
+2022,Hawaii,YoY Change (%),0.52
+2022,Wisconsin,YoY Change (%),0.12
+2022,Missouri,YoY Change (%),0.15
+2022,Tennessee,YoY Change (%),0.14
+2022,Nebraska,YoY Change (%),0.10
+2022,North Dakota,YoY Change (%),0.03
+2022,Idaho,YoY Change (%),0.13
+2022,Rhode Island,YoY Change (%),0.21
+2022,Mississippi,YoY Change (%),0.04
+2022,Vermont,YoY Change (%),0.33
+2022,Maryland,YoY Change (%),0.40
+2022,Indiana,YoY Change (%),0.12
+2022,Massachusetts,YoY Change (%),0.35
+2022,New Mexico,YoY Change (%),0.15
+2022,Pennsylvania,YoY Change (%),0.21
+2022,Alaska,YoY Change (%),0.13
+2022,Arkansas,YoY Change (%),0.10
+2022,Michigan,YoY Change (%),0.18
+2022,South Dakota,YoY Change (%),0.05
+2022,Texas,YoY Change (%),0.26
+2022,South Carolina,YoY Change (%),0.12
+2022,Wyoming,YoY Change (%),0.04
+2022,Illinois,YoY Change (%),0.31
+2022,District Of Columbia,YoY Change (%),0.70
+2022,Ohio,YoY Change (%),0.13
+2022,Delaware,YoY Change (%),0.26
+2022,Minnesota,YoY Change (%),0.19
+2022,Oklahoma,YoY Change (%),0.21
+2022,North Carolina,YoY Change (%),0.23
+2022,Virginia,YoY Change (%),0.34
+2022,Arizona,YoY Change (%),0.37
+2022,Montana,YoY Change (%),0.17
+2022,New York,YoY Change (%),0.29
+2022,West Virginia,YoY Change (%),0.06
+2022,Washington,YoY Change (%),0.56
+2022,Louisiana,YoY Change (%),0.08
+2022,California,YoY Change (%),0.89
+2022,Alabama,YoY Change (%),0.08
+2022,Florida,YoY Change (%),0.39
+2022,Colorado,YoY Change (%),0.41
+2022,Utah,YoY Change (%),0.37
+2022,Iowa,YoY Change (%),0.08
+2022,Connecticut,YoY Change (%),0.29
+2022,Nevada,YoY Change (%),0.61
+2022,Maine,YoY Change (%),0.17
+2022,New Hampshire,YoY Change (%),0.22
+2022,Kansas,YoY Change (%),0.12
+2022,Oregon,YoY Change (%),0.44
+2022,Georgia,YoY Change (%),0.27
+2022,New Jersey,YoY Change (%),0.55
+2023,New Mexico,3yr Rolling Avg EV Share (%),0.37
+2023,Michigan,3yr Rolling Avg EV Share (%),0.39
+2023,Georgia,3yr Rolling Avg EV Share (%),0.65
+2023,Iowa,3yr Rolling Avg EV Share (%),0.20
+2023,Florida,3yr Rolling Avg EV Share (%),0.94
+2023,Washington,3yr Rolling Avg EV Share (%),1.57
+2023,District Of Columbia,3yr Rolling Avg EV Share (%),1.86
+2023,Indiana,3yr Rolling Avg EV Share (%),0.29
+2023,New York,3yr Rolling Avg EV Share (%),0.79
+2023,Texas,3yr Rolling Avg EV Share (%),0.60
+2023,South Dakota,3yr Rolling Avg EV Share (%),0.13
+2023,West Virginia,3yr Rolling Avg EV Share (%),0.13
+2023,Wyoming,3yr Rolling Avg EV Share (%),0.12
+2023,Delaware,3yr Rolling Avg EV Share (%),0.61
+2023,Nevada,3yr Rolling Avg EV Share (%),1.28
+2023,Illinois,3yr Rolling Avg EV Share (%),0.67
+2023,North Carolina,3yr Rolling Avg EV Share (%),0.52
+2023,Connecticut,3yr Rolling Avg EV Share (%),0.76
+2023,Mississippi,3yr Rolling Avg EV Share (%),0.09
+2023,New Hampshire,3yr Rolling Avg EV Share (%),0.50
+2023,Colorado,3yr Rolling Avg EV Share (%),1.15
+2023,Nebraska,3yr Rolling Avg EV Share (%),0.24
+2023,Maryland,3yr Rolling Avg EV Share (%),0.94
+2023,California,3yr Rolling Avg EV Share (%),2.50
+2023,North Dakota,3yr Rolling Avg EV Share (%),0.08
+2023,Virginia,3yr Rolling Avg EV Share (%),0.74
+2023,Louisiana,3yr Rolling Avg EV Share (%),0.15
+2023,Montana,3yr Rolling Avg EV Share (%),0.31
+2023,Massachusetts,3yr Rolling Avg EV Share (%),0.93
+2023,Pennsylvania,3yr Rolling Avg EV Share (%),0.47
+2023,Minnesota,3yr Rolling Avg EV Share (%),0.49
+2023,Idaho,3yr Rolling Avg EV Share (%),0.30
+2023,Ohio,3yr Rolling Avg EV Share (%),0.34
+2023,Wisconsin,3yr Rolling Avg EV Share (%),0.30
+2023,Kentucky,3yr Rolling Avg EV Share (%),0.19
+2023,New Jersey,3yr Rolling Avg EV Share (%),1.24
+2023,Arkansas,3yr Rolling Avg EV Share (%),0.18
+2023,South Carolina,3yr Rolling Avg EV Share (%),0.27
+2023,Vermont,3yr Rolling Avg EV Share (%),0.92
+2023,Arizona,3yr Rolling Avg EV Share (%),1.01
+2023,Oklahoma,3yr Rolling Avg EV Share (%),0.36
+2023,Hawaii,3yr Rolling Avg EV Share (%),1.83
+2023,Alaska,3yr Rolling Avg EV Share (%),0.35
+2023,Rhode Island,3yr Rolling Avg EV Share (%),0.50
+2023,Missouri,3yr Rolling Avg EV Share (%),0.33
+2023,Alabama,3yr Rolling Avg EV Share (%),0.18
+2023,Tennessee,3yr Rolling Avg EV Share (%),0.35
+2023,Kansas,3yr Rolling Avg EV Share (%),0.29
+2023,Oregon,3yr Rolling Avg EV Share (%),1.24
+2023,Maine,3yr Rolling Avg EV Share (%),0.41
+2023,Utah,3yr Rolling Avg EV Share (%),0.93
+2023,Arkansas,EV Share (%),0.26
+2023,Alabama,EV Share (%),0.27
+2023,Tennessee,EV Share (%),0.51
+2023,Georgia,EV Share (%),0.96
+2023,Alaska,EV Share (%),0.48
+2023,Virginia,EV Share (%),1.10
+2023,Idaho,EV Share (%),0.43
+2023,Kentucky,EV Share (%),0.29
+2023,Nebraska,EV Share (%),0.35
+2023,Montana,EV Share (%),0.45
+2023,Colorado,EV Share (%),1.66
+2023,Massachusetts,EV Share (%),1.34
+2023,North Carolina,EV Share (%),0.77
+2023,Indiana,EV Share (%),0.42
+2023,Ohio,EV Share (%),0.49
+2023,Michigan,EV Share (%),0.59
+2023,Minnesota,EV Share (%),0.72
+2023,South Carolina,EV Share (%),0.41
+2023,Hawaii,EV Share (%),2.37
+2023,New Jersey,EV Share (%),1.84
+2023,North Dakota,EV Share (%),0.13
+2023,Maryland,EV Share (%),1.42
+2023,Maine,EV Share (%),0.60
+2023,Wyoming,EV Share (%),0.17
+2023,Oregon,EV Share (%),1.68
+2023,New Hampshire,EV Share (%),0.72
+2023,Rhode Island,EV Share (%),0.73
+2023,Arizona,EV Share (%),1.38
+2023,Vermont,EV Share (%),1.32
+2023,New York,EV Share (%),1.16
+2023,Oklahoma,EV Share (%),0.53
+2023,Pennsylvania,EV Share (%),0.69
+2023,Illinois,EV Share (%),0.99
+2023,West Virginia,EV Share (%),0.19
+2023,South Dakota,EV Share (%),0.19
+2023,Delaware,EV Share (%),0.92
+2023,Kansas,EV Share (%),0.43
+2023,Utah,EV Share (%),1.30
+2023,Missouri,EV Share (%),0.48
+2023,Connecticut,EV Share (%),1.07
+2023,Nevada,EV Share (%),1.85
+2023,New Mexico,EV Share (%),0.53
+2023,California,EV Share (%),3.41
+2023,Louisiana,EV Share (%),0.22
+2023,Washington,EV Share (%),2.23
+2023,Texas,EV Share (%),0.89
+2023,District Of Columbia,EV Share (%),2.60
+2023,Mississippi,EV Share (%),0.13
+2023,Wisconsin,EV Share (%),0.45
+2023,Florida,EV Share (%),1.37
+2023,Iowa,EV Share (%),0.29
+2023,Nebraska,Total EV Registrations,6900
+2023,Michigan,Total EV Registrations,50300
+2023,North Carolina,Total EV Registrations,70200
+2023,Montana,Total EV Registrations,4600
+2023,Alaska,Total EV Registrations,2700
+2023,Alabama,Total EV Registrations,13000
+2023,Vermont,Total EV Registrations,7800
+2023,Delaware,Total EV Registrations,8400
+2023,Washington,Total EV Registrations,152100
+2023,Iowa,Total EV Registrations,9000
+2023,Massachusetts,Total EV Registrations,73800
+2023,Minnesota,Total EV Registrations,37100
+2023,Nevada,Total EV Registrations,47400
+2023,Virginia,Total EV Registrations,84900
+2023,Indiana,Total EV Registrations,26100
+2023,Oregon,Total EV Registrations,64400
+2023,South Dakota,Total EV Registrations,1700
+2023,Illinois,Total EV Registrations,99600
+2023,Kentucky,Total EV Registrations,11600
+2023,Louisiana,Total EV Registrations,8200
+2023,Texas,Total EV Registrations,230100
+2023,Rhode Island,Total EV Registrations,6400
+2023,Pennsylvania,Total EV Registrations,70200
+2023,New Jersey,Total EV Registrations,134800
+2023,Colorado,Total EV Registrations,90100
+2023,West Virginia,Total EV Registrations,2800
+2023,North Dakota,Total EV Registrations,1000
+2023,New Hampshire,Total EV Registrations,9900
+2023,Mississippi,Total EV Registrations,3600
+2023,California,Total EV Registrations,1256600
+2023,New Mexico,Total EV Registrations,10300
+2023,Maryland,Total EV Registrations,72100
+2023,Tennessee,Total EV Registrations,33200
+2023,Arizona,Total EV Registrations,89800
+2023,Ohio,Total EV Registrations,50400
+2023,Wyoming,Total EV Registrations,1100
+2023,District Of Columbia,Total EV Registrations,8100
+2023,Maine,Total EV Registrations,7400
+2023,Utah,Total EV Registrations,40000
+2023,Arkansas,Total EV Registrations,7100
+2023,Connecticut,Total EV Registrations,31600
+2023,Wisconsin,Total EV Registrations,24900
+2023,Kansas,Total EV Registrations,11300
+2023,Oklahoma,Total EV Registrations,22800
+2023,Hawaii,Total EV Registrations,25600
+2023,South Carolina,Total EV Registrations,20900
+2023,New York,Total EV Registrations,131300
+2023,Idaho,Total EV Registrations,8500
+2023,Florida,Total EV Registrations,254900
+2023,Georgia,Total EV Registrations,92400
+2023,Missouri,Total EV Registrations,26900
+2023,Kentucky,YoY Change (%),0.10
+2023,North Dakota,YoY Change (%),0.05
+2023,Mississippi,YoY Change (%),0.04
+2023,Florida,YoY Change (%),0.44
+2023,Nevada,YoY Change (%),0.54
+2023,District Of Columbia,YoY Change (%),0.75
+2023,Indiana,YoY Change (%),0.13
+2023,Colorado,YoY Change (%),0.55
+2023,Georgia,YoY Change (%),0.33
+2023,Pennsylvania,YoY Change (%),0.22
+2023,South Dakota,YoY Change (%),0.06
+2023,Nebraska,YoY Change (%),0.11
+2023,Minnesota,YoY Change (%),0.24
+2023,West Virginia,YoY Change (%),0.06
+2023,New Hampshire,YoY Change (%),0.21
+2023,Connecticut,YoY Change (%),0.32
+2023,Hawaii,YoY Change (%),0.54
+2023,Michigan,YoY Change (%),0.20
+2023,Kansas,YoY Change (%),0.14
+2023,Arkansas,YoY Change (%),0.07
+2023,Texas,YoY Change (%),0.30
+2023,Wyoming,YoY Change (%),0.05
+2023,Iowa,YoY Change (%),0.09
+2023,Alaska,YoY Change (%),0.12
+2023,Oklahoma,YoY Change (%),0.15
+2023,Tennessee,YoY Change (%),0.17
+2023,Missouri,YoY Change (%),0.15
+2023,Maryland,YoY Change (%),0.51
+2023,Utah,YoY Change (%),0.37
+2023,Idaho,YoY Change (%),0.12
+2023,Delaware,YoY Change (%),0.33
+2023,North Carolina,YoY Change (%),0.26
+2023,Oregon,YoY Change (%),0.44
+2023,Virginia,YoY Change (%),0.36
+2023,Washington,YoY Change (%),0.70
+2023,Louisiana,YoY Change (%),0.06
+2023,Montana,YoY Change (%),0.12
+2023,Rhode Island,YoY Change (%),0.24
+2023,Ohio,YoY Change (%),0.16
+2023,South Carolina,YoY Change (%),0.14
+2023,Arizona,YoY Change (%),0.37
+2023,Alabama,YoY Change (%),0.09
+2023,Vermont,YoY Change (%),0.43
+2023,New Mexico,YoY Change (%),0.16
+2023,California,YoY Change (%),0.91
+2023,Maine,YoY Change (%),0.19
+2023,New York,YoY Change (%),0.41
+2023,Wisconsin,YoY Change (%),0.16
+2023,New Jersey,YoY Change (%),0.62
+2023,Illinois,YoY Change (%),0.32
+2023,Massachusetts,YoY Change (%),0.43
